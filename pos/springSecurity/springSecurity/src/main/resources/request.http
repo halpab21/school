@@ -1,0 +1,41 @@
+@user=user
+@password=93802e46-6dd4-489e-8b1b-04330f97a1bd
+POST http://localhost:8080/book
+Content-Type: application/json
+Authorization: Basic {{user}} {{password}}
+
+{
+   "name": "Book5",
+   "author": "Author5"
+}
+###
+GET http://localhost:8080/books/4
+###
+GET http://localhost:8080/books/12
+
+###
+GET http://localhost:8080/hello
+
+###
+GET http://localhost:8080/auth/ninja
+
+###
+POST localhost:8080/auth/signup
+Content-Type: application/json
+
+{
+  "firstName": "Dejan",
+  "lastName": "Babic",
+  "email": "babdeb21@htl.com",
+  "password": "Golem123"
+}
+
+###
+
+POST localhost:8080/auth/signin
+Content-Type: application/json
+
+{
+  "email": "babdeb21@htl.com",
+  "password": "Golem123"
+}
